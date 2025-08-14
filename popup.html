@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FocusGuard</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>FocusGuard</h1>
+            <div class="status-indicator" id="statusIndicator">
+                <span class="status-text" id="statusText">Inactive</span>
+            </div>
+        </div>
+        
+        <div class="content">
+            <div class="task-section">
+                <label for="currentTask">Current Task:</label>
+                <input type="text" id="currentTask" placeholder="Enter what you're working on..." maxlength="100">
+            </div>
+            
+            <div class="controls">
+                <button id="toggleButton" class="primary-btn">Start Focus Mode</button>
+                <button id="allowSiteButton" class="secondary-btn">Allow Current Site</button>
+            </div>
+            
+            <div class="info">
+                <p class="allowed-site" id="allowedSite">No site allowed</p>
+                <p class="help-text">Focus mode will block all websites except your allowed site.</p>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <a href="https://buymeacoffee.com/aminwani" target="_blank" class="coffee-link">☕</a>
+        </div>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>
